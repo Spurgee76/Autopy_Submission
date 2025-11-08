@@ -1,0 +1,29 @@
+﻿# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.*
+
+# Editor files
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build / packaging
+dist/
+build/
+
+# Local test output / proof files (do NOT upload these)
+autopy_output.html
+protected_page.html
+
+# Logs
+*.log
